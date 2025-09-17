@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1-Player Car Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hud">
+    <div class="hud-left">
+      <span>Score: </span><span id="score">0</span>
+    </div>
+    <div class="hud-center">
+      <span class="hint">Controls: ← → or A D • Pause: P • Restart: R</span>
+    </div>
+    <div class="hud-right">
+      <span>Best: </span><span id="best">0</span>
+    </div>
+  </div>
+
+  <div id="game">
+    <div id="road">
+      <div class="lane-mark center"></div>
+      <div class="lane-mark right"></div>
+      <div class="lane-mark left"></div>
+    </div>
+    <div id="player" class="car"></div>
+    <div id="obstacles"></div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="modal">
+      <h1 id="title">1-Player Car Game</h1>
+      <p id="message">Avoid oncoming cars and score points over time.</p>
+      <button id="startBtn">Start</button>
+      <button id="restartBtn" class="hidden">Restart</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html> 
